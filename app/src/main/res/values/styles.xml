@@ -1,0 +1,7 @@
+<resources>
+    <style name="Theme.LloydAIX" parent="Theme.AppCompat.NoActionBar">
+        <item name="android:statusBarColor">#131314</item>
+        <item name="android:navigationBarColor">#131314</item>
+        <item name="android:windowBackground">#131314</item>
+    </style>
+</resources>
